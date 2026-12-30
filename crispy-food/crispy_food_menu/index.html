@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Crispy - fresh food, made with love. Explore our delicious menu."/>
+    <title>Crispy | Explore Our Menu</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/media.css"/>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Crispy home"><span class="brand-mark">C</span><span>crispy<span class="brand-dot">.</span></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#">Home</a><a class="active" href="#menu">Menu</a
+        ><a href="#about">About us</a><a href="#contact">Contact</a>
+      </nav>
+    
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="breadcrumbs">
+          <a href="#">Home</a><span>/</span><span>Menu</span>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">FRESH · TASTY · MADE WITH LOVE</p>
+          <h1 id="page-title">Explore our <em>menu</em></h1>
+          <p>
+            Good food brings people together. Find your new favourite<br
+              class="desktop-break"/>
+            bite, freshly prepared just for you.
+          </p>
+        </div>
+        <div class="hero-stamp">
+          <img src="./image/hero--.jpg" alt="">
+        </div>
+      </section>
+
+      <section class="menu-layout" id="menu">
+        <aside class="filters" aria-label="Menu filters">
+          <div class="filter-heading">
+            <h2>Filters</h2>
+            <a href="#menu">Clear all</a>
+          </div>
+          <div class="filter-group">
+            <h3>Categories</h3>
+            <label class="check-row"><input type="checkbox" checked /> All items<span>24</span></label>
+            <label class="check-row"><input type="checkbox" /> Burgers <span>08</span></label>
+            <label class="check-row"><input type="checkbox" /> Pizza <span>06</span></label>
+            <label class="check-row"><input type="checkbox" /> Snacks <span>05</span></label>
+            <label class="check-row"><input type="checkbox" /> Drinks <span>05</span></label>
+          </div>
+          <div class="filter-group">
+            <h3>Price range</h3>
+            <div class="price-labels"><span>₹99</span><span>₹599</span></div>
+            <input class="range" type="range" min="99" max="599" value="399" aria-label="Maximum price"/>
+            <p class="muted small">Choose your perfect price</p>
+          </div>
+          
+         <div class="filter-group">
+            <h3>Dietary options</h3>
+            <label class="check-row"><input type="checkbox" /> Vegetarian</label>
+            <label class="check-row"><input type="checkbox" /> Vegan</label>
+            <label class="check-row"><input type="checkbox" /> Gluten-free</label>
+          </div>
+          <a class="clear-button" href="#menu">Clear filters</a>
+        </aside>
+
+        <div class="products-area">
+          <div class="sorting-row">
+            <p>
+              Showing <strong>8</strong> of <strong>24</strong> delicious items
+            </p>
+            <label class="sort-control">Sort by:
+              <select aria-label="Sort products">
+                <option>Popularity</option>
+                <option>Price: low to high</option>
+                <option>Price: high to low</option>
+              </select>
+            </label>
+          </div>
+          <div class="product-grid">
+            <article class="food-card">
+              <div class="food-photo">
+                <img src="./image/crispy-burger.jpg" alt="Classic cheeseburger"/>
+                  <span class="add-button" aria-hidden="true">+</span>
+              </div>
+              <div class="food-info">
+                <div class="food-meta">
+                  <span>Burger</span><span class="rating"> 4.9</span>
+                </div>
+                <h3>Classic Crispy Burger</h3>
+                <p>Juicy patty, melted cheese and our signature sauce.</p>
+                <div class="card-bottom">
+                  <strong>₹199</strong><span class="time"> 15-20 min</span>
+                </div>
+              </div>
+            </article>
+            <article class="food-card">
+              <div class="food-photo">
+                <img src="./image/veg_cheese_pizza.jpg"alt="Margherita pizza"/>
+                
+                <span class="add-button" aria-hidden="true">+</span>
+              </div>
+              <div class="food-info">
+                <div class="food-meta">
+                  <span>Pizza</span><span class="rating"> 4.8</span>
+                </div>
+                <h3>Margherita Pizza</h3>
+                <p>Classic tomato, mozzarella and fresh basil.</p>
+                <div class="card-bottom">
+                  <strong>₹299</strong><span class="time"> 20-25 min</span>
+                </div>
+              </div>
+            </article>
+            <article class="food-card">
+              <div class="food-photo">
+                <img src="./image/fren-frise.jpg" alt="Golden french fries"/>
+            <span class="add-button" aria-hidden="true">+</span>
+              </div>
+              <div class="food-info">
+                <div class="food-meta">
+                  <span>Snacks</span><span class="rating"> 4.7</span>
+                </div>
+                <h3>Golden French Fries</h3>
+                <p>Golden, crunchy fries with a pinch of sea salt.</p>
+                <div class="card-bottom">
+                  <strong>₹119</strong><span class="time"> 10-15 min</span>
+                </div>
+              </div>
+            </article>
+            <article class="food-card">
+              <div class="food-photo">
+                <img src="./image/paniir-tikka.webp" alt="Paneer tikka wrap"/>
+                <span class="add-button" aria-hidden="true">+</span>
+              </div>
+              <div class="food-info">
+                <div class="food-meta">
+                  <span>Wraps</span><span class="rating"> 4.6</span>
+                </div>
+                <h3>Paneer Tikka Wrap</h3>
+                <p>Smoky paneer, crunchy veggies and mint chutney.</p>
+                <div class="card-bottom">
+                  <strong>₹179</strong><span class="time"> 15-20 min</span>
+                </div>
+              </div>
+            </article>
+            <article class="food-card">
+              <div class="food-photo">
+                <img src="./image/pasta.jpg"alt="Creamy alfredo pasta"/>
+                  <span class="add-button" aria-hidden="true">+</span>
+              </div>
+              <div class="food-info">
+                <div class="food-meta">
+                  <span>Pasta</span><span class="rating">4.8</span>
+                </div>
+                <h3>Creamy Alfredo Pasta</h3>
+                <p>Silky white sauce, herbs and parmesan cheese.</p>
+                <div class="card-bottom">
+                  <strong>₹249</strong><span class="time"> 20-25 min</span>
+                </div>
+              </div>
+            </article>
+            <article class="food-card">
+              <div class="food-photo">
+                <img src="./image/images.jpg" alt=""/>
+                <span class="add-button" aria-hidden="true">+</span>
+              </div>
+              <div class="food-info">
+                <div class="food-meta">
+                  <span>Snacks</span><span class="rating">★ 4.7</span>
+                </div>
+                <h3>Crispy Cold Coffee</h3>
+                <p>Golden crunchy bites with a creamy dip.</p>
+                <div class="card-bottom">
+                  <strong>₹229</strong><span class="time">◷ 15-20 min</span>
+                </div>
+              </div>
+            </article>
+            <article class="food-card">
+              <div class="food-photo">
+                <img src="./image/chocolate.jpg" alt="Chocolate milkshake"/>
+                <span class="add-button" aria-hidden="true">+</span>
+              </div>
+              <div class="food-info">
+                <div class="food-meta">
+                  <span>Drinks</span><span class="rating"> 4.9</span>
+                </div>
+                <h3>Chocolate Thick Shake</h3>
+                <p>Rich chocolate blended into a creamy shake.</p>
+                <div class="card-bottom">
+                  <strong>₹159</strong><span class="time">5-10 min</span>
+                </div>
+              </div>
+            </article>
+            <article class="food-card">
+              <div class="food-photo">
+                <img src="./image/roasted-vegetable-salad-recipe.webp" alt="Fresh garden salad"/>
+                
+                <span class="add-button" aria-hidden="true">+</span>
+              </div>
+              <div class="food-info">
+                <div class="food-meta">
+                  <span>Healthy</span><span class="rating"> 4.6</span>
+                </div>
+                <h3>Garden Fresh Salad</h3>
+                <p>Crisp greens, cherry tomatoes and house dressing.</p>
+                <div class="card-bottom">
+                  <strong>₹149</strong><span class="time"> 10-15 min</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="about">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-light" href="#"><span class="brand-mark">C</span><span>crispy<span class="brand-dot">.</span></span></a>
+          <p>
+            Fresh ingredients, bold flavours and<br />happy moments in every
+            bite.
+          </p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="#menu">Our menu</a><a href="#about">About us</a
+          ><a href="#menu">Special offers</a>
+        </div>
+        <div>
+          <h3>Information</h3>
+          <a href="#contact">FAQs</a><a href="#contact">Privacy policy</a><a href="#contact">Terms & conditions</a>
+        </div>
+        <div id="contact">
+          <h3>Get in touch</h3>
+          <p>hello@crispyfood.com</p>
+          <p>+91 98765 43210</p>
+          <p>Surat, Gujarat, India</p>
+        </div>
+      </div>
+      <div class="copyright">
+         2026 Crispy Food. All rights reserved.
+        <span>Made with for food lovers</span>
+      </div>
+    </footer>
+  </body>
+</html>
